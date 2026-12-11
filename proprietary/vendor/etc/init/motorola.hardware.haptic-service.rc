@@ -1,0 +1,8 @@
+service vendor.mot.haptic-hal /vendor/bin/hw/motorola.hardware.haptic-service
+    class hal
+    user system
+    group system
+    # Disabled: passthrough legacy vibrator HAL cannot open device (no timed_output
+    # node on this kernel, vibrator_open failed -19) and restart-loops every 5s.
+    # Mediatek AIDL vibrator service provides vibration via FS3001 leds interface.
+    disabled
